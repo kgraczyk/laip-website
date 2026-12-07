@@ -1,0 +1,10 @@
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <strong>{{ site.Title }}</strong><br>
+      <span class="muted">{{ site.Params.affiliation }}</span>
+    </div>
+    <div class="footer-links">{{ partial "links.html" . }}</div>
+    <div class="muted small">© {{ now.Year }} {{ site.Title }}</div>
+  </div>
+</footer>

@@ -1,0 +1,12 @@
+{{ define "main" }}
+<section class="wrap narrow page">
+  <header class="page-head">
+    <h1>{{ .Title }}</h1>
+    {{ with .Description }}<p class="lead">{{ . }}</p>{{ end }}
+  </header>
+  {{ .Content }}
+  <div class="post-list">
+    {{ range .Pages.ByDate.Reverse }}{{ partial "post-card.html" . }}{{ end }}
+  </div>
+</section>
+{{ end }}

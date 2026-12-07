@@ -1,0 +1,12 @@
+<div class="team">
+  {{ range site.Data.team }}
+  <div class="member">
+    {{ if .photo }}<img src="{{ .photo | relURL }}" alt="{{ .name }}">{{ else }}<div class="avatar" aria-hidden="true">{{ substr .name 0 1 }}</div>{{ end }}
+    <div>
+      <strong>{{ with .url }}<a href="{{ . }}">{{ end }}{{ .name }}{{ if .url }}</a>{{ end }}</strong>
+      <div class="muted small">{{ .role }}</div>
+      {{ with .interests }}<div class="small">{{ . }}</div>{{ end }}
+    </div>
+  </div>
+  {{ end }}
+</div>

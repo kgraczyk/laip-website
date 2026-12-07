@@ -1,0 +1,54 @@
+baseURL = "https://laip-science.org/"
+languageCode = "en"
+title = "LAIP"
+enableRobotsTXT = true
+
+[params]
+  # TODO: change to the full name of the lab
+  fullName = "LAIP — Laboratory [full name here]"
+  tagline = "Machine learning and Bayesian methods for physics — from neutrino–nucleus interactions to porous media."
+  description = "LAIP research group website: machine learning for physics, neutrino–nucleus interactions, Bayesian neural networks."
+  affiliation = "Institute of Theoretical Physics, University of Wrocław"   # TODO: verify
+  email = ""   # TODO: your e-mail address (hidden until filled in)
+  github = "https://github.com/kgraczyk"
+  orcid = "https://orcid.org/0000-0002-0038-6340"
+  scholar = "https://scholar.google.com/citations?user=7rV5lp4AAAAJ"
+  linkedin = "https://www.linkedin.com/in/krzysztof-graczyk-63490110/"
+
+[menus]
+  [[menus.main]]
+    name = "Lab"
+    pageRef = "/lab"
+    weight = 10
+  [[menus.main]]
+    name = "Publications"
+    pageRef = "/publications"
+    weight = 20
+  [[menus.main]]
+    name = "Blog"
+    pageRef = "/blog"
+    weight = 30
+  [[menus.main]]
+    name = "About me"
+    pageRef = "/about"
+    weight = 40
+  [[menus.main]]
+    name = "Contact"
+    pageRef = "/contact"
+    weight = 50
+
+[markup.goldmark.renderer]
+  unsafe = true
+
+[markup.goldmark.extensions.passthrough]
+  enable = true
+  [markup.goldmark.extensions.passthrough.delimiters]
+    block = [['\[', '\]'], ['$$', '$$']]
+    inline = [['\(', '\)'], ['$', '$']]
+
+[outputs]
+  home = ["HTML", "RSS"]
+  section = ["HTML", "RSS"]
+
+[taxonomies]
+  tag = "tags"

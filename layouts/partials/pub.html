@@ -1,0 +1,17 @@
+{{/* renders one publication; context: dict with "p" */}}
+{{ $p := .p }}
+<li class="pub">
+  <div class="pub-title">{{ $p.title }}</div>
+  <div class="pub-authors">
+    {{ range $i, $a := $p.authors }}{{ if $i }}, {{ end }}{{ if in $a "Graczyk" }}<strong>{{ $a }}</strong>{{ else }}{{ $a }}{{ end }}{{ end }}
+  </div>
+  <div class="pub-meta">
+    {{ if $p.venue }}<span class="venue">{{ $p.venue }}</span>{{ else if $p.preprint }}<span class="tag">preprint</span>{{ end }}
+    <span class="year">{{ $p.year }}</span>
+    {{ with $p.doi }}<a class="btn-sm" href="https://doi.org/{{ . }}">DOI</a>{{ end }}
+    {{ with $p.arxiv }}<a class="btn-sm" href="https://arxiv.org/abs/{{ . }}">arXiv</a>{{ end }}
+    {{ if and $p.url (not $p.doi) }}<a class="btn-sm" href="{{ $p.url }}">Link</a>{{ end }}
+    {{ with $p.code }}<a class="btn-sm" href="{{ . }}">Code</a>{{ end }}
+    {{ with $p.slides }}<a class="btn-sm" href="{{ . }}">Slides</a>{{ end }}
+  </div>
+</li>

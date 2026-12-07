@@ -1,0 +1,9 @@
+# Research areas shown on the home page and the Lab page. Edit freely.
+- title: Machine learning for neutrino physics
+  text: Deep-learning models of lepton–nucleus scattering — transfer learning, domain adaptation and generative adversarial networks — built into the NuWro Monte Carlo event generator.
+- title: Bayesian neural networks
+  text: Bayesian inference and uncertainty quantification for neural-network fits of nucleon form factors, the proton radius and physics-informed neural networks.
+- title: Deep learning for complex systems
+  text: Convolutional networks that predict porosity, permeability, tortuosity and diffusion in porous media, and count microbiological objects in images.
+- title: Hadron and neutrino theory
+  text: Weak pion production, polarization observables, two-boson exchange effects and electroweak form factors of the nucleon and the Δ(1232) resonance.

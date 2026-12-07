@@ -1,0 +1,13 @@
+{{ define "main" }}
+<article class="wrap narrow page">
+  <header class="page-head">
+    {{ if eq .Section "blog" }}<a class="kicker" href="{{ "/blog/" | relURL }}">← Blog</a>{{ end }}
+    <h1>{{ .Title }}</h1>
+    {{ if eq .Section "blog" }}
+      <p class="muted">{{ .Date.Format "2 January 2006" }}{{ with .Params.author }} · {{ . }}{{ end }} · {{ .ReadingTime }} min read</p>
+    {{ else }}{{ with .Description }}<p class="lead">{{ . }}</p>{{ end }}{{ end }}
+  </header>
+  <div class="prose">{{ .Content }}</div>
+  {{ with .Params.tags }}<p class="tags">{{ range . }}<span class="tag">{{ . }}</span>{{ end }}</p>{{ end }}
+</article>
+{{ end }}

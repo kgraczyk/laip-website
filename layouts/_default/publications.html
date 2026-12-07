@@ -1,0 +1,18 @@
+{{ define "main" }}
+<section class="wrap narrow page">
+  <header class="page-head">
+    <h1>{{ .Title }}</h1>
+    {{ with .Description }}<p class="lead">{{ . }}</p>{{ end }}
+  </header>
+  <div class="prose">{{ .Content }}</div>
+  {{ $pubs := site.Data.publications }}
+  <p class="muted small">{{ len $pubs }} entries · generated from <code>publications.bib</code></p>
+  {{ range (sort (uniq (apply $pubs "index" "." "year")) "value" "desc") }}
+    {{ $y := . }}
+    <h2 class="year-head">{{ $y }}</h2>
+    <ul class="pub-list">
+      {{ range where $pubs "year" $y }}{{ partial "pub.html" (dict "p" .) }}{{ end }}
+    </ul>
+  {{ end }}
+</section>
+{{ end }}

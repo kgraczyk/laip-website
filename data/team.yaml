@@ -1,0 +1,14 @@
+# Lab members, shown on the Lab page with the {{< team >}} shortcode.
+# photo: put the image in static/images/team/ and write e.g. /images/team/name.jpg
+- name: Krzysztof M. Graczyk
+  role: Principal investigator
+  url: /about/
+  photo: ""
+  interests: Machine learning for physics, Bayesian methods, neutrino interactions
+
+# TODO: add members, e.g.
+# - name: Jane Doe
+#   role: PhD student
+#   url: ""
+#   photo: /images/team/jane-doe.jpg
+#   interests: Generative models for event simulation

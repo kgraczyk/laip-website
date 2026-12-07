@@ -1,0 +1,46 @@
+{{ define "main" }}
+<section class="hero">
+  <div class="wrap">
+    <p class="kicker">{{ site.Params.affiliation }}</p>
+    <h1>{{ site.Params.fullName }}</h1>
+    <p class="lead">{{ site.Params.tagline }}</p>
+    <p class="hero-actions">
+      <a class="btn" href="{{ "/lab/" | relURL }}">About the lab</a>
+      <a class="btn ghost" href="{{ "/publications/" | relURL }}">Publications</a>
+    </p>
+  </div>
+</section>
+
+<section class="wrap section">
+  <div class="prose home-intro">{{ .Content }}</div>
+</section>
+
+{{ with site.Data.research }}
+<section class="wrap section">
+  <h2 class="section-title">Research</h2>
+  <div class="cards">
+    {{ range . }}
+    <div class="card">
+      <h3>{{ .title }}</h3>
+      <p>{{ .text }}</p>
+    </div>
+    {{ end }}
+  </div>
+</section>
+{{ end }}
+
+<section class="wrap section two-col">
+  <div>
+    <h2 class="section-title">Selected publications</h2>
+    <ul class="pub-list compact">
+      {{ range first 4 (where site.Data.publications "featured" true) }}{{ partial "pub.html" (dict "p" .) }}{{ end }}
+    </ul>
+    <a class="more" href="{{ "/publications/" | relURL }}">All publications →</a>
+  </div>
+  <div>
+    <h2 class="section-title">From the blog</h2>
+    {{ range first 3 (where site.RegularPages "Section" "blog") }}{{ partial "post-card.html" . }}{{ end }}
+    <a class="more" href="{{ "/blog/" | relURL }}">All posts →</a>
+  </div>
+</section>
+{{ end }}

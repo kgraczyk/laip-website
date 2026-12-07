@@ -1,0 +1,983 @@
+[
+ {
+  "key": "Prasad:2026bqa",
+  "type": "article",
+  "title": "Incorporating deep neural networks into lepton-nucleus interaction modeling",
+  "authors": [
+   "H. Prasad",
+   "J. T. Sobczyk",
+   "K. M. Graczyk",
+   "B. E. Kowal",
+   "R. D. Banerjee",
+   "J. L. Bonilla"
+  ],
+  "year": 2026,
+  "month": 10,
+  "venue": "",
+  "preprint": true,
+  "doi": "",
+  "arxiv": "2610.40912",
+  "url": "",
+  "code": "",
+  "slides": "",
+  "featured": false
+ },
+ {
+  "key": "Bonilla:2026jkm",
+  "type": "article",
+  "title": "Machine-learning-based neutrino-event generation constrained by experimental measurements",
+  "authors": [
+   "J. L. Bonilla",
+   "K. M. Graczyk",
+   "R. D. Banerjee",
+   "B. E. Kowal",
+   "H. Prasad",
+   "J. T. Sobczyk"
+  ],
+  "year": 2026,
+  "month": 10,
+  "venue": "",
+  "preprint": true,
+  "doi": "",
+  "arxiv": "2610.20870",
+  "url": "",
+  "code": "",
+  "slides": "",
+  "featured": false
+ },
+ {
+  "key": "Graczyk:2026zsa",
+  "type": "article",
+  "title": "Inclusive electron-nucleus cross section models from domain adaptation",
+  "authors": [
+   "K. M. Graczyk",
+   "B. E. Kowal",
+   "R. D. Banerjee",
+   "J. L. Bonilla",
+   "H. Prasad",
+   "J. T. Sobczyk"
+  ],
+  "year": 2026,
+  "month": 9,
+  "venue": "",
+  "preprint": true,
+  "doi": "",
+  "arxiv": "2609.08463",
+  "url": "",
+  "code": "",
+  "slides": "",
+  "featured": false
+ },
+ {
+  "key": "Prasad:2025hty",
+  "type": "article",
+  "title": "Fine-tuning final state interactions model in the nuwro Monte Carlo event generator",
+  "authors": [
+   "H. Prasad",
+   "J. T. Sobczyk",
+   "R. D. Banerjee",
+   "J. L. Bonilla",
+   "K. M. Graczyk",
+   "B. E. Kowal",
+   "A. M. Ankowski"
+  ],
+  "year": 2026,
+  "month": 0,
+  "venue": "Phys. Rev. D 113, 096023",
+  "preprint": false,
+  "doi": "10.1103/zsbh-z9td",
+  "arxiv": "2512.23350",
+  "url": "",
+  "code": "",
+  "slides": "",
+  "featured": false
+ },
+ {
+  "key": "Bonilla:2025rrn",
+  "type": "article",
+  "title": "Transfer learning for neutrino scattering: Domain adaptation with generative adversarial networks",
+  "authors": [
+   "J. L. Bonilla",
+   "K. M. Graczyk",
+   "A. M. Ankowski",
+   "R. D. Banerjee",
+   "B. E. Kowal",
+   "H. Prasad",
+   "J. T. Sobczyk"
+  ],
+  "year": 2026,
+  "month": 0,
+  "venue": "Phys. Rev. D 113, 053001",
+  "preprint": false,
+  "doi": "10.1103/kwjj-wp1c",
+  "arxiv": "2508.12987",
+  "url": "",
+  "code": "",
+  "slides": "",
+  "featured": false
+ },
+ {
+  "key": "Ankowski:2025umq",
+  "type": "article",
+  "title": "Spectral function approach in NuWro: modeling of multinucleon final states in quasielastic scattering",
+  "authors": [
+   "A. M. Ankowski",
+   "R. D. Banerjee",
+   "J. T. Sobczyk",
+   "J. L. Bonilla",
+   "K. M. Graczyk",
+   "B. E. Kowal",
+   "H. Prasad"
+  ],
+  "year": 2025,
+  "month": 8,
+  "venue": "",
+  "preprint": true,
+  "doi": "",
+  "arxiv": "2508.10101",
+  "url": "",
+  "code": "",
+  "slides": "",
+  "featured": false
+ },
+ {
+  "key": "graczyk2024electronnucleuscrosssectionstransfer",
+  "type": "article",
+  "title": "Electron-Nucleus Cross Sections from Transfer Learning",
+  "authors": [
+   "K. M. Graczyk",
+   "B. E. Kowal",
+   "A. M. Ankowski",
+   "R. D. Banerjee",
+   "J. L. Bonilla",
+   "H. Prasad",
+   "J. T. Sobczyk"
+  ],
+  "year": 2025,
+  "month": 8,
+  "venue": "Phys. Rev. Lett. 135, 052502",
+  "preprint": false,
+  "doi": "10.1103/zxv6-22tz",
+  "arxiv": "",
+  "url": "https://link.aps.org/doi/10.1103/zxv6-22tz",
+  "code": "",
+  "slides": "",
+  "featured": true
+ },
+ {
+  "key": "Prasad:2025efg",
+  "type": "inproceedings",
+  "title": "Developments in NuWro Monte Carlo generator",
+  "authors": [
+   "H. Prasad",
+   "J. T. Sobczyk",
+   "A. M. Ankowski",
+   "J. L. Bonilla",
+   "R. D. Banerjee",
+   "K. M. Graczyk",
+   "B. E. Kowal"
+  ],
+  "year": 2025,
+  "month": 1,
+  "venue": "",
+  "preprint": true,
+  "doi": "",
+  "arxiv": "2501.11470",
+  "url": "",
+  "code": "",
+  "slides": "",
+  "featured": false
+ },
+ {
+  "key": "GraczykMatyka2025",
+  "type": "incollection",
+  "title": "Głębokie sieci neuronowe dla fizyki",
+  "authors": [
+   "K. M. Graczyk",
+   "M. Matyka"
+  ],
+  "year": 2025,
+  "month": 0,
+  "venue": "In: BadAI. Nauka w erze sztucznej inteligencji, Wydawnictwo Uniwersytetu Wrocławskiego, pp. 35–54",
+  "preprint": false,
+  "doi": "",
+  "arxiv": "",
+  "url": "https://wuwr.eu/produkt/badai-nauka-w-erze-sztucznej-inteligencji/",
+  "code": "",
+  "slides": "",
+  "featured": false
+ },
+ {
+  "key": "Kowal:2025qkk",
+  "type": "article",
+  "title": "Re-optimization of a deep neural network model for electron-carbon scattering using new experimental data",
+  "authors": [
+   "B. E. Kowal",
+   "K. M. Graczyk",
+   "A. M. Ankowski",
+   "R. D. Banerjee",
+   "J. L. Bonilla",
+   "H. Prasad",
+   "J. T. Sobczyk"
+  ],
+  "year": 2025,
+  "month": 0,
+  "venue": "Phys. Rev. C 112, 055504",
+  "preprint": false,
+  "doi": "10.1103/ydvc-2567",
+  "arxiv": "2508.00996",
+  "url": "",
+  "code": "",
+  "slides": "",
+  "featured": false
+ },
+ {
+  "key": "Bonilla:2025wir",
+  "type": "article",
+  "title": "Generative adversarial neural networks for simulating neutrino interactions",
+  "authors": [
+   "J. L. Bonilla",
+   "K. M. Graczyk",
+   "A. M. Ankowski",
+   "R. D. Banerjee",
+   "B. E. Kowal",
+   "H. Prasad",
+   "J. T. Sobczyk"
+  ],
+  "year": 2025,
+  "month": 0,
+  "venue": "Phys. Rev. D 112, 013007",
+  "preprint": false,
+  "doi": "10.1103/l6td-93sr",
+  "arxiv": "2502.20244",
+  "url": "",
+  "code": "",
+  "slides": "",
+  "featured": true
+ },
+ {
+  "key": "Prasad:2024gnv",
+  "type": "article",
+  "title": "New multinucleon knockout model in the NuWro Monte Carlo generator",
+  "authors": [
+   "H. Prasad",
+   "J. T. Sobczyk",
+   "A. M. Ankowski",
+   "J. L. Bonilla",
+   "R. D. Banerjee",
+   "K. M. Graczyk",
+   "B. E. Kowal"
+  ],
+  "year": 2025,
+  "month": 0,
+  "venue": "Phys. Rev. D 111, 036032",
+  "preprint": false,
+  "doi": "10.1103/PhysRevD.111.036032",
+  "arxiv": "",
+  "url": "",
+  "code": "",
+  "slides": "",
+  "featured": false
+ },
+ {
+  "key": "Kowal:2023dcq",
+  "type": "article",
+  "title": "Empirical fits to inclusive electron-carbon scattering data obtained by deep-learning methods",
+  "authors": [
+   "B. E. Kowal",
+   "K. M. Graczyk",
+   "A. M. Ankowski",
+   "R. D. Banerjee",
+   "H. Prasad",
+   "J. T. Sobczyk"
+  ],
+  "year": 2024,
+  "month": 8,
+  "venue": "Phys. Rev. C 110, 025501",
+  "preprint": false,
+  "doi": "10.1103/PhysRevC.110.025501",
+  "arxiv": "",
+  "url": "https://link.aps.org/doi/10.1103/PhysRevC.110.025501",
+  "code": "",
+  "slides": "",
+  "featured": false
+ },
+ {
+  "key": "Rwik2024",
+  "type": "article",
+  "title": "JLab spectral functions of argon in nuwro and their implications for MicroBooNE",
+  "authors": [
+   "R. D. Banerjee",
+   "A. M. Ankowski",
+   "K. M. Graczyk",
+   "B. E. Kowal",
+   "H. Prasad",
+   "J. T. Sobczyk"
+  ],
+  "year": 2024,
+  "month": 4,
+  "venue": "Phys. Rev. D 109, 073004",
+  "preprint": false,
+  "doi": "10.1103/PhysRevD.109.073004",
+  "arxiv": "",
+  "url": "https://link.aps.org/doi/10.1103/PhysRevD.109.073004",
+  "code": "",
+  "slides": "",
+  "featured": false
+ },
+ {
+  "key": "graczyk2023bayesian",
+  "type": "misc",
+  "title": "Bayesian Reasoning for Physics Informed Neural Networks",
+  "authors": [
+   "K. M. Graczyk",
+   "K. Witkowski"
+  ],
+  "year": 2023,
+  "month": 0,
+  "venue": "",
+  "preprint": true,
+  "doi": "",
+  "arxiv": "2308.13222",
+  "url": "",
+  "code": "",
+  "slides": "",
+  "featured": false
+ },
+ {
+  "key": "Graczyk:2023lrm",
+  "type": "article",
+  "title": "Neutral current neutrino and antineutrino scattering off the polarized nucleon",
+  "authors": [
+   "K. M. Graczyk",
+   "B. E. Kowal"
+  ],
+  "year": 2023,
+  "month": 0,
+  "venue": "Phys. Rev. D 108, 093002",
+  "preprint": false,
+  "doi": "10.1103/PhysRevD.108.093002",
+  "arxiv": "2307.00661",
+  "url": "",
+  "code": "",
+  "slides": "",
+  "featured": false
+ },
+ {
+  "key": "GraczykMatyka2023",
+  "type": "article",
+  "title": "Deep learning for diffusion in porous media",
+  "authors": [
+   "K. M. Graczyk",
+   "D. Strzelczyk",
+   "M. Matyka"
+  ],
+  "year": 2023,
+  "month": 0,
+  "venue": "Scientific Reports 13, 9769",
+  "preprint": false,
+  "doi": "10.1038/s41598-023-36466-w",
+  "arxiv": "",
+  "url": "https://doi.org/10.1038/s41598-023-36466-w",
+  "code": "",
+  "slides": "",
+  "featured": false
+ },
+ {
+  "key": "Graczyk2022",
+  "type": "article",
+  "title": "Self-normalized density map (SNDM) for counting microbiological objects",
+  "authors": [
+   "K. M. Graczyk",
+   "J. Pawłowski",
+   "S. Majchrowska",
+   "T. Golan"
+  ],
+  "year": 2022,
+  "month": 6,
+  "venue": "Scientific Reports 12, 10583",
+  "preprint": false,
+  "doi": "10.1038/s41598-022-14879-3",
+  "arxiv": "",
+  "url": "https://doi.org/10.1038/s41598-022-14879-3",
+  "code": "",
+  "slides": "",
+  "featured": false
+ },
+ {
+  "key": "Durka:2022nih",
+  "type": "article",
+  "title": "N=2 resonant superalgebra for supergravity",
+  "authors": [
+   "R. Durka",
+   "K. M. Graczyk"
+  ],
+  "year": 2022,
+  "month": 0,
+  "venue": "Phys. Lett. B 833, 137366",
+  "preprint": false,
+  "doi": "10.1016/j.physletb.2022.137366",
+  "arxiv": "2205.05921",
+  "url": "",
+  "code": "",
+  "slides": "",
+  "featured": false
+ },
+ {
+  "key": "Durka:2021glk",
+  "type": "article",
+  "title": "Resonant superalgebras for supergravity",
+  "authors": [
+   "R. Durka",
+   "K. M. Graczyk"
+  ],
+  "year": 2022,
+  "month": 0,
+  "venue": "Eur. Phys. J. C 82, 254",
+  "preprint": false,
+  "doi": "10.1140/epjc/s10052-022-10156-9",
+  "arxiv": "2108.10304",
+  "url": "",
+  "code": "",
+  "slides": "",
+  "featured": false
+ },
+ {
+  "key": "Graczyk:2021oyl",
+  "type": "article",
+  "title": "Model dependence of the polarization asymmetries in weak pion production off the nucleon",
+  "authors": [
+   "K. M. Graczyk",
+   "B. E. Kowal"
+  ],
+  "year": 2021,
+  "month": 0,
+  "venue": "Phys. Rev. D 104, 033005",
+  "preprint": false,
+  "doi": "10.1103/PhysRevD.104.033005",
+  "arxiv": "2106.11383",
+  "url": "",
+  "code": "",
+  "slides": "",
+  "featured": false
+ },
+ {
+  "key": "Graczyk:2020hih",
+  "type": "article",
+  "title": "Predicting Porosity, Permeability, and Tortuosity of Porous Media from Images by Deep Learning",
+  "authors": [
+   "K. M. Graczyk",
+   "M. Matyka"
+  ],
+  "year": 2020,
+  "month": 0,
+  "venue": "Sci. Rep. 10, 21488",
+  "preprint": false,
+  "doi": "10.1038/s41598-020-78415-x",
+  "arxiv": "2007.02820",
+  "url": "",
+  "code": "",
+  "slides": "",
+  "featured": true
+ },
+ {
+  "key": "Graczyk:2019xwg",
+  "type": "article",
+  "title": "Spin asymmetries in quasielastic charged current neutrino-nucleon scattering",
+  "authors": [
+   "K. M. Graczyk",
+   "B. E. Kowal"
+  ],
+  "year": 2020,
+  "month": 0,
+  "venue": "Phys. Rev. D 101, 073002",
+  "preprint": false,
+  "doi": "10.1103/PhysRevD.101.073002",
+  "arxiv": "1912.00064",
+  "url": "",
+  "code": "",
+  "slides": "",
+  "featured": false
+ },
+ {
+  "key": "Graczyk:2019opm",
+  "type": "article",
+  "title": "Polarization Effects in Neutrino-Nucleon Interactions",
+  "authors": [
+   "K. M. Graczyk",
+   "B. E. Kowal"
+  ],
+  "year": 2019,
+  "month": 0,
+  "venue": "Acta Phys. Polon. B 50, 1771–1780",
+  "preprint": false,
+  "doi": "10.5506/APhysPolB.50.1771",
+  "arxiv": "",
+  "url": "",
+  "code": "",
+  "slides": "",
+  "featured": false
+ },
+ {
+  "key": "Graczyk:2019blt",
+  "type": "article",
+  "title": "Spin asymmetry in single pion production induced by weak interactions of neutrinos with polarized nucleons",
+  "authors": [
+   "K. M. Graczyk",
+   "B. E. Kowal"
+  ],
+  "year": 2019,
+  "month": 0,
+  "venue": "Phys. Rev. D 99, 053002",
+  "preprint": false,
+  "doi": "10.1103/PhysRevD.99.053002",
+  "arxiv": "1902.03671",
+  "url": "",
+  "code": "",
+  "slides": "",
+  "featured": false
+ },
+ {
+  "key": "Alvarez-Ruso:2018rdx",
+  "type": "article",
+  "title": "Nucleon axial form factor from a Bayesian neural-network analysis of neutrino-scattering data",
+  "authors": [
+   "L. Alvarez-Ruso",
+   "K. M. Graczyk",
+   "E. Saul-Sala"
+  ],
+  "year": 2019,
+  "month": 0,
+  "venue": "Phys. Rev. C 99, 025204",
+  "preprint": false,
+  "doi": "10.1103/PhysRevC.99.025204",
+  "arxiv": "1805.00905",
+  "url": "",
+  "code": "",
+  "slides": "",
+  "featured": false
+ },
+ {
+  "key": "Graczyk:2017rti",
+  "type": "article",
+  "title": "Polarization Transfer in Weak Pion Production off the Nucleon",
+  "authors": [
+   "K. M. Graczyk",
+   "B. E. Kowal"
+  ],
+  "year": 2018,
+  "month": 0,
+  "venue": "Phys. Rev. D 97, 013001",
+  "preprint": false,
+  "doi": "10.1103/PhysRevD.97.013001",
+  "arxiv": "1711.04868",
+  "url": "",
+  "code": "",
+  "slides": "",
+  "featured": false
+ },
+ {
+  "key": "Graczyk:2017ngi",
+  "type": "article",
+  "title": "Single Pion Production Induced by ν-nucleon Interactions",
+  "authors": [
+   "K. M. Graczyk",
+   "B. E. Kowal"
+  ],
+  "year": 2017,
+  "month": 0,
+  "venue": "Acta Phys. Polon. B 48, 2219",
+  "preprint": false,
+  "doi": "10.5506/APhysPolB.48.2219",
+  "arxiv": "",
+  "url": "",
+  "code": "",
+  "slides": "",
+  "featured": false
+ },
+ {
+  "key": "Graczyk:2015kka",
+  "type": "article",
+  "title": "Zemach moments of the proton from Bayesian inference",
+  "authors": [
+   "K. M. Graczyk",
+   "C. Juszczak"
+  ],
+  "year": 2015,
+  "month": 0,
+  "venue": "Phys. Rev. C 91, 045205",
+  "preprint": false,
+  "doi": "10.1103/PhysRevC.91.045205",
+  "arxiv": "",
+  "url": "",
+  "code": "",
+  "slides": "",
+  "featured": false
+ },
+ {
+  "key": "Zmuda:2015rea",
+  "type": "article",
+  "title": "Electroweak single pion production and form factors of the Δ(1232) resonance",
+  "authors": [
+   "J. Zmuda",
+   "K. Graczyk"
+  ],
+  "year": 2015,
+  "month": 0,
+  "venue": "AIP Conf. Proc. 1680, 020013",
+  "preprint": false,
+  "doi": "10.1063/1.4931872",
+  "arxiv": "1501.03086",
+  "url": "",
+  "code": "",
+  "slides": "",
+  "featured": false
+ },
+ {
+  "key": "Graczyk:2014coa",
+  "type": "article",
+  "title": "Applications of Neural Networks in Hadron Physics",
+  "authors": [
+   "K. M. Graczyk",
+   "C. Juszczak"
+  ],
+  "year": 2015,
+  "month": 0,
+  "venue": "J. Phys. G 42, 034019",
+  "preprint": false,
+  "doi": "10.1088/0954-3899/42/3/034019",
+  "arxiv": "",
+  "url": "",
+  "code": "",
+  "slides": "",
+  "featured": false
+ },
+ {
+  "key": "Graczyk:2014lba",
+  "type": "article",
+  "title": "Proton radius from Bayesian inference",
+  "authors": [
+   "K. M. Graczyk",
+   "C. Juszczak"
+  ],
+  "year": 2014,
+  "month": 0,
+  "venue": "Phys. Rev. C 90, 054334",
+  "preprint": false,
+  "doi": "10.1103/PhysRevC.90.054334",
+  "arxiv": "",
+  "url": "",
+  "code": "",
+  "slides": "",
+  "featured": false
+ },
+ {
+  "key": "Graczyk:2014dpa",
+  "type": "article",
+  "title": "Electroweak form factors of the Δ(1232) resonance",
+  "authors": [
+   "K. M. Graczyk",
+   "J. Zmuda",
+   "J. T. Sobczyk"
+  ],
+  "year": 2014,
+  "month": 0,
+  "venue": "Phys. Rev. D 90, 093001",
+  "preprint": false,
+  "doi": "10.1103/PhysRevD.90.093001",
+  "arxiv": "1407.5445",
+  "url": "",
+  "code": "",
+  "slides": "",
+  "featured": false
+ },
+ {
+  "key": "Graczyk:2013fha",
+  "type": "article",
+  "title": "Relevance of Two Boson Exchange Effect in Quasi-Elastic Charged Current Neutrino-Nucleon Interaction",
+  "authors": [
+   "K. M. Graczyk"
+  ],
+  "year": 2014,
+  "month": 0,
+  "venue": "Phys. Lett. B 732, 315-319",
+  "preprint": false,
+  "doi": "10.1016/j.physletb.2014.03.065",
+  "arxiv": "1308.5581",
+  "url": "",
+  "code": "",
+  "slides": "",
+  "featured": false
+ },
+ {
+  "key": "Graczyk:2013pca",
+  "type": "article",
+  "title": "Comparison of Neural Network and Hadronic Model Predictions of Two-Photon Exchange Effect",
+  "authors": [
+   "K. M. Graczyk"
+  ],
+  "year": 2013,
+  "month": 0,
+  "venue": "Phys. Rev. C 88, 065205",
+  "preprint": false,
+  "doi": "10.1103/PhysRevC.88.065205",
+  "arxiv": "1306.5991",
+  "url": "",
+  "code": "",
+  "slides": "",
+  "featured": false
+ },
+ {
+  "key": "Golan:2013jtj",
+  "type": "article",
+  "title": "Extraction of Axial Mass and Strangeness Values from the MiniBooNE Neutral Current Elastic Cross Section Measurement",
+  "authors": [
+   "T. Golan",
+   "K. M. Graczyk",
+   "C. Juszczak",
+   "J. T. Sobczyk"
+  ],
+  "year": 2013,
+  "month": 0,
+  "venue": "Phys. Rev. C 88, 024612",
+  "preprint": false,
+  "doi": "10.1103/PhysRevC.88.024612",
+  "arxiv": "1302.3890",
+  "url": "",
+  "code": "",
+  "slides": "",
+  "featured": false
+ },
+ {
+  "key": "Graczyk:2011kh",
+  "type": "article",
+  "title": "Two-Photon Exchange Effect Studied with Neural Networks",
+  "authors": [
+   "K. M. Graczyk"
+  ],
+  "year": 2011,
+  "month": 0,
+  "venue": "Phys. Rev. C 84, 034314",
+  "preprint": false,
+  "doi": "10.1103/PhysRevC.84.034314",
+  "arxiv": "",
+  "url": "",
+  "code": "",
+  "slides": "",
+  "featured": false
+ },
+ {
+  "key": "Graczyk:2010gw",
+  "type": "article",
+  "title": "Neural Network Parameterizations of Electromagnetic Nucleon Form Factors",
+  "authors": [
+   "K. M. Graczyk",
+   "P. Plonski",
+   "R. Sulej"
+  ],
+  "year": 2010,
+  "month": 0,
+  "venue": "JHEP 1009, 053",
+  "preprint": false,
+  "doi": "10.1007/JHEP09(2010)053",
+  "arxiv": "1006.0342",
+  "url": "",
+  "code": "",
+  "slides": "",
+  "featured": false
+ },
+ {
+  "key": "Graczyk:2009zh",
+  "type": "article",
+  "title": "Single pion production induced by neutrino-nucleon interactions",
+  "authors": [
+   "K. M. Graczyk"
+  ],
+  "year": 2009,
+  "month": 0,
+  "venue": "PoS EPS-HEP2009, 286",
+  "preprint": false,
+  "doi": "",
+  "arxiv": "0909.5084",
+  "url": "",
+  "code": "",
+  "slides": "",
+  "featured": false
+ },
+ {
+  "key": "Graczyk:2009qm",
+  "type": "article",
+  "title": "C(5)**A axial form factor from bubble chamber experiments",
+  "authors": [
+   "K. M. Graczyk",
+   "D. Kielczewska",
+   "P. Przewlocki",
+   "J. T. Sobczyk"
+  ],
+  "year": 2009,
+  "month": 0,
+  "venue": "Phys. Rev. D 80, 093001",
+  "preprint": false,
+  "doi": "10.1103/PhysRevD.80.093001",
+  "arxiv": "0908.2175",
+  "url": "",
+  "code": "",
+  "slides": "",
+  "featured": false
+ },
+ {
+  "key": "Alberico:2008sz",
+  "type": "article",
+  "title": "Electromagnetic form factors of the nucleon: New Fit and analysis of uncertainties",
+  "authors": [
+   "W. M. Alberico",
+   "S. M. Bilenky",
+   "C. Giunti",
+   "K. M. Graczyk"
+  ],
+  "year": 2009,
+  "month": 0,
+  "venue": "Phys. Rev. C 79, 065204",
+  "preprint": false,
+  "doi": "10.1103/PhysRevC.79.065204",
+  "arxiv": "0812.3539",
+  "url": "",
+  "code": "",
+  "slides": "",
+  "featured": false
+ },
+ {
+  "key": "Graczyk:2008zz",
+  "type": "article",
+  "title": "Lepton mass effects in weak charged current single pion production",
+  "authors": [
+   "K. M. Graczyk",
+   "J. T. Sobczyk"
+  ],
+  "year": 2008,
+  "month": 0,
+  "venue": "Phys. Rev. D 77, 053003",
+  "preprint": false,
+  "doi": "10.1103/PhysRevD.77.053003",
+  "arxiv": "0709.4634",
+  "url": "",
+  "code": "",
+  "slides": "",
+  "featured": false
+ },
+ {
+  "key": "Graczyk:2007bc",
+  "type": "article",
+  "title": "Form Factors in the Quark Resonance Model",
+  "authors": [
+   "K. M. Graczyk",
+   "J. T. Sobczyk"
+  ],
+  "year": 2008,
+  "month": 0,
+  "venue": "Phys. Rev. D 77, 053001",
+  "preprint": false,
+  "doi": "10.1103/PhysRevD.77.053001",
+  "arxiv": "0707.3561",
+  "url": "",
+  "code": "",
+  "slides": "",
+  "featured": false
+ },
+ {
+  "key": "Graczyk:2005uv",
+  "type": "article",
+  "title": "Quark-hadron duality in the Rein-Sehgal model",
+  "authors": [
+   "K. M. Graczyk",
+   "C. Juszczak",
+   "J. T. Sobczyk"
+  ],
+  "year": 2007,
+  "month": 0,
+  "venue": "Nucl. Phys. A 781, 227-246",
+  "preprint": false,
+  "doi": "10.1016/j.nuclphysa.2006.10.036",
+  "arxiv": "hep-ph/0512015",
+  "url": "",
+  "code": "",
+  "slides": "",
+  "featured": false
+ },
+ {
+  "key": "Graczyk:2006xd",
+  "type": "article",
+  "title": "Appearance of quark-hadron duality in the Rein-Sehgal model",
+  "authors": [
+   "K. M. Graczyk",
+   "C. Juszczak",
+   "J. T. Sobczyk"
+  ],
+  "year": 2006,
+  "month": 0,
+  "venue": "Nucl. Phys. Proc. Suppl. 159, 241-244",
+  "preprint": false,
+  "doi": "10.1016/j.nuclphysbps.2006.08.043",
+  "arxiv": "hep-ph/0601077",
+  "url": "",
+  "code": "",
+  "slides": "",
+  "featured": false
+ },
+ {
+  "key": "Graczyk:2004vg",
+  "type": "article",
+  "title": "Tau polarization in charge current neutrino-nucleon deep inelastic scattering",
+  "authors": [
+   "K. M. Graczyk"
+  ],
+  "year": 2005,
+  "month": 0,
+  "venue": "Nucl. Phys. B Proc. Suppl. 139, 150–153",
+  "preprint": false,
+  "doi": "10.1016/j.nuclphysbps.2004.11.230",
+  "arxiv": "hep-ph/0407283",
+  "url": "",
+  "code": "",
+  "slides": "",
+  "featured": false
+ },
+ {
+  "key": "Graczyk:2004uy",
+  "type": "article",
+  "title": "Tau polarization in quasielastic charged-current neutrino(antineutrino)-nucleus scattering",
+  "authors": [
+   "K. M. Graczyk"
+  ],
+  "year": 2005,
+  "month": 0,
+  "venue": "Nucl. Phys. A 748, 313-330",
+  "preprint": false,
+  "doi": "10.1016/j.nuclphysa.2004.10.029",
+  "arxiv": "hep-ph/0407275",
+  "url": "",
+  "code": "",
+  "slides": "",
+  "featured": false
+ },
+ {
+  "key": "Sobczyk:2004va",
+  "type": "article",
+  "title": "WroNG - Wroclaw Neutrino Generator of events for single pion production",
+  "authors": [
+   "J. T. Sobczyk",
+   "J. A. Nowak",
+   "K. M. Graczyk"
+  ],
+  "year": 2005,
+  "month": 0,
+  "venue": "Nucl. Phys. Proc. Suppl. 139, 266-271",
+  "preprint": false,
+  "doi": "10.1016/j.nuclphysbps.2004.11.218",
+  "arxiv": "hep-ph/0407277",
+  "url": "",
+  "code": "",
+  "slides": "",
+  "featured": false
+ }
+]
