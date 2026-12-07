@@ -1,6 +1,6 @@
 <header class="site-header">
   <div class="wrap nav">
-    <a class="brand" href="{{ "/" | relURL }}"><span class="brand-mark" aria-hidden="true"></span>{{ site.Title }}</a>
+    <a class="brand" href="{{ "/" | relURL }}">{{ with site.Params.logoMark }}<img class="brand-logo" src="{{ . | relURL }}" alt="{{ site.Title }}">{{ else }}<span class="brand-mark" aria-hidden="true"></span>{{ site.Title }}{{ end }}</a>
     <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Menu">
     <label for="nav-toggle" class="nav-burger" aria-hidden="true"><span></span></label>
     <nav>

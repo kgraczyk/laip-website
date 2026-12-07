@@ -4,7 +4,7 @@ description: "Who we are, what we work on and how to join us."
 ---
 
 <!-- TODO: say what LAIP stands for and when/where the lab was founded -->
-**LAIP** is a research group at the Institute of Theoretical Physics, University of Wrocław.
+**LAIP (Laboratory of AI for Physics)** is a research group at the Institute of Theoretical Physics, University of Wrocław.
 We work at the intersection of theoretical physics and machine learning.
 
 ## Research

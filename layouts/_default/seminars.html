@@ -1,0 +1,36 @@
+{{ define "main" }}
+{{ $s := site.Data.seminars }}
+{{ $today := now.Format "2006-01-02" }}
+<section class="wrap narrow page">
+  <header class="page-head">
+    <h1>{{ .Title }}</h1>
+    {{ with .Description }}<p class="lead">{{ . }}</p>{{ end }}
+    {{ with $s.info }}<p class="sem-info"><strong>Seminar:</strong> {{ . }}</p>{{ end }}
+  </header>
+  <div class="prose">{{ .Content }}</div>
+  {{ range $s.years }}
+    <h2 class="year-head">{{ .year }}</h2>
+    <ul class="pub-list">
+      {{ range .talks }}
+        {{ $d := time.AsTime .date }}
+        <li class="pub sem">
+          <div class="sem-date">
+            <time datetime="{{ $d.Format "2006-01-02" }}">{{ $d.Format "02.01.2006" }}</time>
+            {{ with .note }}<span class="sem-note">({{ . }})</span>{{ end }}
+            {{ if ge ($d.Format "2006-01-02") $today }}<span class="tag">upcoming</span>{{ end }}
+          </div>
+          <div class="pub-title">{{ .title }}</div>
+          <div class="pub-authors">{{ .speaker }}</div>
+          {{ with .abstract }}
+            <details class="sem-abstract">
+              <summary>Abstract</summary>
+              <div class="prose">{{ . | markdownify }}</div>
+            </details>
+          {{ end }}
+          {{ with .slides }}<div class="pub-meta"><a class="btn-sm" href="{{ . }}">Slides</a></div>{{ end }}
+        </li>
+      {{ end }}
+    </ul>
+  {{ end }}
+</section>
+{{ end }}

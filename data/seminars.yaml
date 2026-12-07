@@ -1,0 +1,135 @@
+# LAIP seminar — talks grouped by academic year, newest first.
+# Fields: date (YYYY-MM-DD), title, speaker, note (optional, e.g. changed time),
+#         abstract (optional, Markdown), slides (optional URL).
+
+info: "Fridays, 10:15, room 416"
+
+years:
+  - year: "2026/2027"
+    talks:
+      - date: 2026-11-30
+        note: "this time Monday, 12:00"
+        title: "Basics of AAE"
+        speaker: "Adrian Fernandez Duro"
+        abstract: "Introduction to Adversarial AutoEncoders."
+      - date: 2026-10-23
+        note: "this time 14:45"
+        title: "A.I. Generative Models for Realistic Neutrino Simulation"
+        speaker: "dr Luis Bonilla"
+        abstract: |
+          Precise measurements of neutrino oscillations will be used to probe physics beyond the Standard Model, but they rely on accurate models of neutrinos interactions with atomic nuclei — a notoriously difficult problem. We present an alternative approach: an A.I.-based event generator that learns neutrino–nucleus interactions from Monte Carlo simulation that later can be fine-tuned directly on experimental cross-section measurements. We show that a model calibrated on MicroBooNE data not only improves its description of observables it was never trained on but also remains consistent with measurements from a different neutrino beam. This opens a new route toward experiment-constrained interaction models that are portable across detectors and neutrino sources — a key ingredient for the next generation of long-baseline neutrino experiments such as DUNE and Hyper-Kamiokande.
+      - date: 2026-10-16
+        note: "this time 13:30"
+        title: "Computational Modelling with Single Prompts"
+        speaker: "dr hab. Maciej Matyka"
+        abstract: |
+          Regardless of how we look at AI large language models (LLMs) — as a massive collection of data from which we can cleverly extract information, as an assistant who can perform simple tasks for us and write simple codes, or perhaps as a machine that randomly selects words, in a sense guided by what it has seen in the past — we are undoubtedly witnessing, and taking part, in a revolution in theoretical and computational sciences. In the talk, I will discuss selected aspects of using modern large language models and agentic systems, such as ChatGPT or Claude. I will develop the concept of a single prompts developed in my recent book [1] and use it to generate computer code for dozens of models across computational physics, statistical physics, computational fluid dynamics, far beyond [1]. I will illustrate the presentation with practical examples from statistical and soft-matter physics and include results from students in the modelling class that I taught.
+
+  - year: "2025/2026"
+    talks:
+      - date: 2026-06-12
+        note: "this time 11:05"
+        title: "Feature-based approach to classification of anomalous diffusion"
+        speaker: "dr hab. Janusz Szwabiński (PWr)"
+        abstract: |
+          The most popular method to identify the class of a single-particle tracking trajectory is based on the mean-square displacement (MSD). However, due to its known limitations, several other approaches have already been proposed. With recent advances in algorithms and developments in modern hardware, there is growing interest in machine-learning approaches to the classification of diffusion modes. Among the available algorithms, deep neural networks seem particularly important, as they already constitute the state-of-the-art classification methods in many domains. However, the traditional feature-based methods may still be worth considering, since they are usually easier to interpret and work better on small data.
+
+          In this talk, a feature-based algorithm will be adopted for the problem of trajectory classification. Different sets of features and their impact on the performance of the classifier will be discussed. The resulting models will then be applied to real data for G protein-coupled receptors and G proteins. Their results will be compared to recent statistical methods going beyond MSD.
+      - date: 2026-05-29
+        title: "Deep Generative Models for modeling neutrino interactions"
+        speaker: "Jan Szurczak"
+        abstract: |
+          It has been shown that Generative Adversarial Network (GAN) models can be successful in simulating neutrino-carbon collisions. Those models belong to a broader family — Deep Generative Models. We investigate whether other models that belong to this group (Variational Autoencoders [VAE] and Normalizing Flow [NF] models in particular) are also suitable for this task.
+
+          In this talk, I will present obtained NF and VAE models and compare their quality with the best of previously obtained GAN models.
+      - date: 2026-05-15
+        title: "Computer vision and deep learning for STM/EC-STM and LEED image analysis: from object detection to tracking in experimental image sequences"
+        speaker: "dr Rafał Lewandkow (IFD, UWr)"
+        abstract: |
+          In this talk, I will present ongoing work on applying computer vision and machine learning methods to image data acquired in STM/EC-STM and LEED experiments. The main challenge in these applications is the analysis of experimental data that are typically limited in size, noisy, variable in quality, and strongly dependent on measurement conditions.
+
+          I will discuss three related directions: molecule detection in STM/EC-STM images, detection and tracking of nanoparticle evolution in EC-STM image sequences, and tracking of diffraction spots in LEED images. The presentation will cover deep learning-based methods, including object detection models and point or structure tracking methods for image sequences.
+
+          The goal is to show how ML/CV methods can support scientific image analysis in cases where full automation is difficult, but well-designed computational tools can make the analysis more systematic, reproducible, and efficient.
+      - date: 2026-04-17
+        title: "Generative adversarial networks as Monte Carlo simulation surrogate of electron-neutrino exclusive interactions at low energies"
+        speaker: "dr Luis Bonilla"
+      - date: 2026-04-10
+        title: "Quantum improved machine learning: a short tale on business and physics"
+        speaker: "dr Jakub Jankowski"
+      - date: 2026-03-06
+        title: "Neural Network Inference Using ONNX Runtime in C++"
+        speaker: "mgr Hemant Prasad"
+      - date: 2025-11-07
+        title: "AI in Physics"
+        speaker: "dr hab. K. Graczyk"
+      - date: 2025-10-17
+        title: "Machine Learning Approach to Generating Neutrino Interactions"
+        speaker: "dr Luis Bonilla"
+
+  - year: "2024/2025"
+    talks:
+      - date: 2025-04-11
+        title: "Automated Machine Learning and Interactive Apps from Notebooks – Tools for Physicists"
+        speaker: "dr Piotr Płoński (MLJAR, Inc.)"
+        abstract: |
+          In this talk, I will show how physicists can use automated machine learning (AutoML) tools to quickly build models from data. I will present MLJAR-supervised – an open-source AutoML tool that automatically creates models, selects the best one, and generates easy-to-read reports.
+
+          I will also introduce MLJAR Studio – a user-friendly IDE that combines code, data, and AI in one place. Finally, I will demonstrate Mercury – a tool that turns Jupyter Notebooks into interactive web apps that can be shared with others.
+
+          The talk will be practical, based on real examples, and focused on tools that make everyday research work easier.
+      - date: 2025-04-03
+        title: "Fluid flows with LLMs"
+        speaker: "dr hab. M. Matyka"
+      - date: 2025-03-28
+        title: "AI in Academia cont."
+        speaker: "dr R. Durka"
+      - date: 2025-03-21
+        title: "Generative adversarial neural networks for simulating neutrino interactions"
+        speaker: "dr L. Bonilla"
+        abstract: |
+          We propose a new approach to simulate neutrino scattering events as an alternative to the standard Monte Carlo generator approach. Generative adversarial neural network (GAN) models are developed to simulate neutrino-carbon collisions in the few-GeV energy range. Two GAN models have been obtained: one simulating only quasielastic neutrino-nucleus scatterings and another simulating all interactions at given neutrino energy, trained on NuWro Monte Carlo simulation. The performance of both models has been assessed using two statistical metrics, and it is shown that both GAN models successfully reproduce the event distributions from the training data set.
+      - date: 2025-03-07
+        title: "AI in Academia"
+        speaker: "dr R. Durka"
+        abstract: |
+          Artificial Intelligence (AI) has the potential to reshape teaching and scientific research. We will explore real-world applications of AI tools, from improving various academic aspects and optimizing workflows to enhancing scientific exploration. I will also highlight recent developments and features, including new tools like Canva, voice-enabled AI, autonomous AI agents, deep research, and recent reasoning models.
+      - date: 2024-11-07
+        title: "AI okiem filozofa – nieco mniej konwencjonalnie"
+        speaker: "dr Łukasz Mścisławski OP (Wrocław University of Science and Technology)"
+      - date: 2024-10-24
+        title: "Deep learning and Neutrino-Nucleus Scattering"
+        speaker: "K. Graczyk"
+
+  - year: "2023/2024"
+    talks:
+      - date: 2024-06-13
+        title: "Attention is all you need, transformer neural network basics"
+        speaker: "B. Domański"
+      - date: 2024-06-06
+        title: "Diffusion Model for MC Simulations"
+        speaker: "L. Bonilla"
+      - date: 2024-05-23
+        title: "Diffusion by Deep Learning"
+        speaker: "D. Strzelczyk"
+      - date: 2024-05-16
+        title: "Empirical fits to inclusive electron-carbon scattering data obtained by deep-learning methods"
+        speaker: "B. Kowal"
+      - date: 2024-05-09
+        title: "Image processing in associative memory. From Hopfield networks to HopfieldLayer"
+        speaker: "B. Domański"
+      - date: 2024-04-25
+        title: "GANs for MC Generator of Events"
+        speaker: "L. Bonilla"
+      - date: 2024-01-18
+        title: "Bayesian Neural Network C++ Library: Review"
+        speaker: "C. Juszczak"
+      - date: 2023-11-30
+        title: "Hopfield model – neural network based associative memory"
+        speaker: "B. Domański"
+      - date: 2023-11-09
+        title: "AI Feynman: A Physics-Inspired Method for Symbolic Regression"
+        speaker: "R. Durka"
+      - date: 2023-10-26
+        title: "Physics Informed Neural Networks"
+        speaker: "K. M. Graczyk"
