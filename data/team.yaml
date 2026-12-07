@@ -6,6 +6,24 @@
   photo: ""
   interests: Machine learning for physics, Bayesian methods, neutrino interactions
 
+- name: Beata E. Kowal
+  role: Postdoctoral researcher
+  url: ""
+  photo: ""
+  interests: Machine learning for physics, Bayesian methods, neutrino interactions
+
+- name: Luis Bonilla
+  role: Postdoc
+  url: ""
+  photo: ""
+  interests: Generative models for neutrino event simulation
+
+- name: Adrián Fernández Duro
+  role: PhD student
+  url: ""
+  photo: ""
+  interests: Generative models for neutrino event simulation
+
 # TODO: add members, e.g.
 # - name: Jane Doe
 #   role: PhD student
