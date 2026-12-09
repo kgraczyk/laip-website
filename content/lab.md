@@ -13,12 +13,11 @@ We work at the intersection of theoretical physics and machine learning.
 Modern neutrino-oscillation experiments need precise models of how neutrinos and electrons
 interact with atomic nuclei. We train deep neural networks on electron-scattering data,
 transfer them to other nuclei and to neutrinos with domain adaptation, and build
-generative models of complete interaction events. These tools are developed together with
-the [NuWro](https://github.com/NuWro/nuwro) Monte Carlo event generator.
+generative models of complete interaction events. 
 
 ### Bayesian neural networks
 We use Bayesian inference to choose network architectures and quantify the uncertainty of
-neural-network fits — from nucleon form factors and the proton radius to physics-informed
+neural-network fits - from nucleon form factors and the proton radius to physics-informed
 neural networks.
 
 ### Deep learning for complex systems
