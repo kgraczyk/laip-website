@@ -728,27 +728,6 @@
   "featured": false
  },
  {
-  "key": "Golan:2013jtj",
-  "type": "article",
-  "title": "Extraction of Axial Mass and Strangeness Values from the MiniBooNE Neutral Current Elastic Cross Section Measurement",
-  "authors": [
-   "T. Golan",
-   "K. M. Graczyk",
-   "C. Juszczak",
-   "J. T. Sobczyk"
-  ],
-  "year": 2013,
-  "month": 0,
-  "venue": "Phys. Rev. C 88, 024612",
-  "preprint": false,
-  "doi": "10.1103/PhysRevC.88.024612",
-  "arxiv": "1302.3890",
-  "url": "",
-  "code": "",
-  "slides": "",
-  "featured": false
- },
- {
   "key": "Graczyk:2011kh",
   "type": "article",
   "title": "Two-Photon Exchange Effect Studied with Neural Networks",
