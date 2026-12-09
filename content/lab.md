@@ -22,7 +22,7 @@ neural networks.
 
 ### Deep learning for complex systems
 Convolutional networks predict transport properties of porous media directly from images,
-and density-map models count microbiological objects.
+and density-map models count microbiological objects. Machine learning for study Supergravity models.
 
 ## Team
 
